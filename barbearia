@@ -1,0 +1,386 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BARBER ELITE | Barbearia Premium</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+}
+
+:root {
+    --gold: #c9a45c;
+    --black: #080808;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #080808;
+    border-bottom: 1px solid #292929;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    color: var(--gold);
+    letter-spacing: 3px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    background: linear-gradient(90deg, #080808 25%, rgba(0,0,0,.65)),
+    url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=1800') center/cover;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.tag {
+    color: var(--gold);
+    letter-spacing: 5px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(45px, 7vw, 78px);
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero p {
+    color: #bbb;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--gold);
+    color: #080808;
+    text-decoration: none;
+    padding: 16px 30px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+section {
+    padding: 90px 10%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-title small {
+    color: var(--gold);
+    letter-spacing: 4px;
+}
+
+.section-title h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    margin-top: 15px;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.service {
+    background: #141414;
+    border: 1px solid #292929;
+    padding: 35px 25px;
+    transition: .3s;
+}
+
+.service:hover {
+    border-color: var(--gold);
+    transform: translateY(-5px);
+}
+
+.service h3 {
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+.service p {
+    color: #aaa;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.price {
+    display: block;
+    font-size: 24px;
+    margin-top: 25px;
+    font-weight: 700;
+}
+
+.about {
+    background: #111;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.about img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+}
+
+.about h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    margin-bottom: 25px;
+}
+
+.about h2 span {
+    color: var(--gold);
+}
+
+.about p {
+    color: #aaa;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    transition: .4s;
+}
+
+.gallery img:hover {
+    transform: scale(1.03);
+}
+
+.contact {
+    text-align: center;
+    background: #111;
+}
+
+.contact p {
+    color: #aaa;
+    margin: 15px 0 30px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    border-top: 1px solid #292929;
+    color: #777;
+    font-size: 12px;
+}
+
+footer span {
+    color: var(--gold);
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 550px;
+        padding: 60px 7%;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 70px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">BARBER ELITE</div>
+    <nav>
+        <a href="#inicio">INÍCIO</a>
+        <a href="#servicos">SERVIÇOS</a>
+        <a href="#sobre">SOBRE</a>
+        <a href="#galeria">GALERIA</a>
+        <a href="#contato">CONTATO</a>
+    </nav>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+    <div class="hero-content">
+        <div class="tag">ESTILO • ELEGÂNCIA • EXCELÊNCIA</div>
+        <h1>Seu estilo.<br><span>Seu padrão.</span></h1>
+        <p>
+            Muito mais que uma barbearia. Uma experiência
+            exclusiva para homens que valorizam estilo,
+            personalidade e qualidade.
+        </p>
+        <a href="#contato" class="btn">AGENDE SEU HORÁRIO</a>
+    </div>
+</section>
+
+<section id="servicos">
+    <div class="section-title">
+        <small>NOSSOS SERVIÇOS</small>
+        <h2>Experiência Premium</h2>
+    </div>
+
+    <div class="services">
+        <div class="service">
+            <h3>Corte Masculino</h3>
+            <p>Cortes modernos e tradicionais com acabamento profissional.</p>
+            <span class="price">R$ 45</span>
+        </div>
+
+        <div class="service">
+            <h3>Barba</h3>
+            <p>Modelagem e acabamento para valorizar seu estilo.</p>
+            <span class="price">R$ 30</span>
+        </div>
+
+        <div class="service">
+            <h3>Corte + Barba</h3>
+            <p>Uma experiência completa de cuidado e estilo.</p>
+            <span class="price">R$ 65</span>
+        </div>
+
+        <div class="service">
+            <h3>Sobrancelha</h3>
+            <p>Acabamento preciso e cuidado nos detalhes.</p>
+            <span class="price">R$ 15</span>
+        </div>
+    </div>
+</section>
+
+<section class="about" id="sobre">
+    <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=900" alt="Barbearia profissional">
+
+    <div>
+        <h2>Mais que um corte.<br><span>Uma identidade.</span></h2>
+        <p>
+            Na BARBER ELITE, acreditamos que cada detalhe
+            faz diferença. Nosso objetivo é oferecer
+            atendimento de qualidade, ambiente sofisticado
+            e resultados que valorizam sua personalidade.
+            <br><br>
+            Venha viver uma experiência diferente.
+        </p>
+    </div>
+</section>
+
+<section id="galeria">
+    <div class="section-title">
+        <small>NOSSO TRABALHO</small>
+        <h2>Galeria de Estilos</h2>
+    </div>
+
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?w=700" alt="Corte masculino">
+        <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=700" alt="Barbeiro trabalhando">
+        <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=700" alt="Barbearia">
+    </div>
+</section>
+
+<section class="contact" id="contato">
+    <div class="section-title">
+        <small>FAÇA SEU AGENDAMENTO</small>
+        <h2>Seu próximo visual começa aqui.</h2>
+    </div>
+
+    <p>Entre em contato e agende seu horário.</p>
+
+    <a class="btn" id="whatsapp" href="#" target="_blank">
+        AGENDAR PELO WHATSAPP
+    </a>
+</section>
+</main>
+
+<footer>
+    © 2026 <span>BARBER ELITE</span> — Todos os direitos reservados.
+</footer>
+
+<script>
+// TROQUE PELO NÚMERO DA BARBEARIA
+const telefone = "5511999999999";
+
+document.getElementById("whatsapp").href =
+    "https://wa.me/" + telefone +
+    "?text=" + encodeURIComponent("Olá! Gostaria de agendar um horário na BARBER ELITE.");
+</script>
+
+</body>
+</html>
